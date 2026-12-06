@@ -44,7 +44,7 @@ SarYay app — records voice (keyboards cannot use the microphone on iOS)
 ### 1. Get the code
 
 ```bash
-git clone https://github.com/<your-account>/SarYay.git
+git clone https://github.com/SuPhoneMo/SarYay.git
 cd SarYay
 ```
 
