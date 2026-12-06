@@ -1,0 +1,18 @@
+# Private, created by tools/setup.py — never commit
+Shared/Config.swift
+App/BurmeseAI.entitlements
+KeyboardExtension/BurmeseAIKeyboard.entitlements
+BurmeseAI.xcodeproj/
+
+# Xcode / macOS
+xcuserdata/
+DerivedData/
+build/
+*.xcuserstate
+.DS_Store
+
+# Supabase CLI local files
+supabase/.temp/
+supabase/.branches/
+.env
+.env.*
