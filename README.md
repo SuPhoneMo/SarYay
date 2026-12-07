@@ -43,6 +43,8 @@ SarYay app — records voice (keyboards cannot use the microphone on iOS)
 
 ### 1. Get the code
 
+Download **SarYay-v1.0.zip** from the [latest release](https://github.com/SuPhoneMo/SarYay/releases/latest) and unzip it, or clone with git:
+
 ```bash
 git clone https://github.com/SuPhoneMo/SarYay.git
 cd SarYay
@@ -177,6 +179,7 @@ SarYay (စာရေး) သည် iPhone အတွက် **မြန်မာ (
 
 ### Setup အဆင့်များ
 
+0. **Code ရယူရန်** — [Latest release](https://github.com/SuPhoneMo/SarYay/releases/latest) မှ **SarYay-v1.0.zip** ကို download လုပ်ပြီး unzip လုပ်ပါ (သို့မဟုတ် `git clone`)။
 1. **လိုအပ်သည်များ** — Mac (Xcode)၊ iPhone၊ [Google AI Studio](https://aistudio.google.com/apikey) မှ Gemini API key (အခမဲ့)၊ Supabase account (အခမဲ့) နှင့် Supabase CLI။
 2. **Server တင်ရန်** — Supabase တွင် project အသစ်တစ်ခု ဖန်တီးပါ (စီးပွားရေး data ရှိသည့် project နှင့် မရောပါနှင့်)။ ထို့နောက်—
    ```bash
